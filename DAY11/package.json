@@ -1,0 +1,17 @@
+{
+  "name": "day11",
+  "version": "1.0.0",
+  "description": "Day 11 JavaScript Testing using Jest",
+  "type": "module",
+  "main": "math.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0",
+    "supertest": "^7.3.2"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
